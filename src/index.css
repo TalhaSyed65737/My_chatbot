@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+   font-family: Outfit;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box
+}
+body{
+  background-color: #000;
+}
+.main{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+span{
+  background:linear-gradient(to right,rgb(34, 221, 231), rgb(237, 4, 125) );
+  font-size: 2vmax;
+  background-clip: text;
+  color: transparent;
+}
+
+button{
+  background-color:rgb(0, 225, 255)
+}
+
+@import "tailwindcss";
